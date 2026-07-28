@@ -1,0 +1,42 @@
+{
+  "name": "@frostjs/frostjs",
+  "version": "1.0.0",
+  "description": "Framework-agnostic tile-tree graph library — node/port/wire geometry, tier-2 grouping, and a minimal YAML reader/writer for per-tile config",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "prepare": "npm run build",
+    "build": "tsc",
+    "build:watch": "tsc -w",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "frostjs",
+    "graph",
+    "node-editor",
+    "tile-tree",
+    "yaml"
+  ],
+  "author": "chevp",
+  "license": "MIT",
+  "devDependencies": {
+    "rimraf": "^5.0.5",
+    "typescript": "^5.3.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chevp/frostjs.git"
+  }
+}
