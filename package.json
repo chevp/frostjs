@@ -1,6 +1,6 @@
 {
-  "name": "@frostjs/frostjs",
-  "version": "1.0.0",
+  "name": "@frost/frostjs",
+  "version": "1.0.1",
   "description": "Framework-agnostic tile-tree graph library — node/port/wire geometry, tier-2 grouping, and a minimal YAML reader/writer for per-tile config",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",

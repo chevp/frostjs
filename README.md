@@ -20,7 +20,7 @@ automatically via a `prepare` script.
 ## Usage
 
 ```ts
-import { computePorts, buildPath, yamlStringify, COMPONENTS } from '@frostjs/frostjs'
+import { computePorts, buildPath, yamlStringify, COMPONENTS } from '@frost/frostjs'
 
 const { map, linkSides } = computePorts(nodes, links)
 ```
